@@ -55,7 +55,7 @@ int main() {
     // Function ko call karke result store karna
     int result = findLargest(A, n);
 
-    cout << "Largest number hai: " << result;
+    cout << "Largest number : " << result;
 
     return 0;
 }*/
