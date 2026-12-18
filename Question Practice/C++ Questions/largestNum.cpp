@@ -78,3 +78,40 @@ int main() {
     cout << largestNum;
     return 0;
 }*/
+
+
+///////////////////////////////////////////////////////// program 4 ///////////////////////////////////////////
+#include <iostream>
+#include <vector>
+#include <algorithm> // max_element ke liye
+using namespace std;
+
+// Largest number nikalne wala function
+int findLargest(const vector<int>& arr) {
+    return *max_element(arr.begin(), arr.end());
+}
+
+int main() {
+    int n;
+    cout << "Kitne numbers enter karne hain? ";
+    cin >> n;
+
+    // Empty ya invalid size check
+    if (n <= 0) {
+        cout << "Invalid size!";
+        return 0;
+    }
+
+    vector<int> arr(n);
+    cout << n << " numbers enter karein: ";
+    for (int i = 0; i < n; i++) {
+        cin >> arr[i];
+    }
+
+    // Function call
+    int largestNum = findLargest(arr);
+    cout << "Largest number hai: " << largestNum;
+
+    return 0;
+}
+
